@@ -74,7 +74,7 @@ export default function SkinAgePage() {
 
   return (
     <PhoneFrame>
-      <div className="flex flex-col overflow-y-auto" style={{ minHeight: "100dvh", background: "#fff" }}>
+      <div className="flex flex-col overflow-y-auto" style={{ height: "100dvh", background: "#fff" }}>
 
         {/* ── Offer banner ── */}
         <div
