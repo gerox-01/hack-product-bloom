@@ -21,7 +21,7 @@ const SCENARIOS: { id: Scenario; label: string; sublabel: string }[] = [
 ];
 
 export function FaceComparison({ nowSrc, goodSrc, badSrc, locked, skinAge, realAge }: FaceComparisonProps) {
-  const [active, setActive] = useState<Scenario>("bad");
+  const [active, setActive] = useState<Scenario>("now");
   const diff = skinAge - realAge;
   const srcMap: Record<Scenario, string> = { now: nowSrc, good: goodSrc, bad: badSrc };
 
